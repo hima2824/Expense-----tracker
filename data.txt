@@ -1,0 +1,3 @@
+2025-10-17,Food,500.0,family gather
+2025-10-17,Food,500.0,Lunch with friends
+2025-10-17,Food,500.0,fam gather
